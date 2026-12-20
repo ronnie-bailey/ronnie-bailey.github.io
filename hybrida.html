@@ -5,20 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Ronnie Bailey — A Record of Study | Hybrid</title>
 
-<!--
-HYBRID TEMPLATE
-- Grand Capitol banner from the "Theatrical" version
-- Restrained dark archival body from the "Compass" version
-- One faint moving compass watermark
-- Single HTML file; keep beside an /images folder
 
-Image paths:
-images/capitol-rotunda.webp
-images/library-study.webp
-images/heritage-civic.webp
-images/engagements/engagement01.jpg through engagement09.jpg
-images/gallery/gallery01.webp through gallery24.webp
--->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,7 +41,7 @@ body{
 h1,h2,h3{font-family:'Cinzel',serif}
 a{color:inherit}
 
-/* COMPASS WATERMARK */
+
 .background-atlas{
   position:fixed;
   inset:0;
@@ -76,7 +63,7 @@ a{color:inherit}
   to{transform:rotate(360deg)}
 }
 
-/* GRAND HERO */
+
 .hero{
   position:relative;
   min-height:780px;
@@ -140,7 +127,7 @@ a{color:inherit}
   font-style:italic;
 }
 
-/* NAV OVER HERO */
+
 .section-nav{
   position:relative;
   z-index:3;
@@ -167,7 +154,7 @@ a{color:inherit}
   border-color:rgba(227,192,106,.55);
 }
 
-/* BODY */
+
 .shell{
   position:relative;
   z-index:2;
@@ -247,7 +234,7 @@ h2{
   font-weight:300;
 }
 
-/* SCROLLABLE TIMELINE + 9 IMAGES */
+
 .engagement-panel{
   display:grid;
   grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);
@@ -343,7 +330,7 @@ h2{
   box-shadow:0 10px 24px rgba(0,0,0,.16);
 }
 
-/* AREAS */
+
 .areas{
   display:grid;
   grid-template-columns:repeat(5,1fr);
@@ -361,7 +348,7 @@ h2{
   font-weight:300;
 }
 
-/* PROFILE */
+
 .duo{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -406,7 +393,7 @@ h2{
   filter:grayscale(.18) brightness(.86);
 }
 
-/* ARCHIVE + LIBRARY */
+
 .lower-grid{
   display:grid;
   grid-template-columns:380px 1fr;
@@ -462,7 +449,7 @@ h2{
   border-color:rgba(227,192,106,.45);
 }
 
-/* CONTACT */
+
 .correspondence{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -520,7 +507,7 @@ footer{
   font-size:.9rem;
 }
 
-/* MOBILE */
+
 @media(max-width:900px){
   .background-atlas{display:none}
   .hero{min-height:auto}

@@ -83,7 +83,7 @@
         .notes-hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.055em; font-weight: 750; line-height: 1.02; margin-bottom: 0.9rem; }
         .notes-hero p { font-size: clamp(1rem, 1.8vw, 1.2rem); color: var(--text-light); max-width: 700px; letter-spacing: -0.02em; }
 
-        /* ---------- News ticker ---------- */
+        
         .ticker-container {
             background: var(--bg-light);
             border: 1px solid var(--border);
@@ -126,7 +126,7 @@
 
         .layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 3rem; align-items: start; }
 
-        /* ---------- Post cards ---------- */
+        
         .post-list { display: flex; flex-direction: column; gap: 1.5rem; }
 
         .post-card {
@@ -161,7 +161,7 @@
             padding: 0.2rem 0.6rem; border-radius: 999px; white-space: nowrap;
         }
 
-        /* ---------- Sidebar / tag cloud ---------- */
+        
         .sidebar { position: sticky; top: 5.5rem; }
         .sidebar-section {
             background: var(--bg-light); border: 1px solid var(--border);
@@ -267,7 +267,6 @@
         postsDir: "posts"
     };
 
-    // ---------- theme ----------
     const htmlElement = document.documentElement;
     document.getElementById('theme-toggle').addEventListener('click', () => {
         const next = (htmlElement.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
@@ -276,7 +275,6 @@
     });
     if (localStorage.getItem('theme') === 'dark') htmlElement.setAttribute('data-theme', 'dark');
 
-    // ---------- helpers ----------
     const rawBase = () =>
         `https://raw.githubusercontent.com/${BLOG_CONFIG.owner}/${BLOG_CONFIG.repo}/${BLOG_CONFIG.branch}/`;
 
@@ -332,7 +330,6 @@
 
     const esc = s => { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
 
-    // ---------- load & render posts ----------
     let allPosts = [];
     let activeTag = null;
 
@@ -428,7 +425,6 @@
         renderPosts();
     });
 
-    // ---------- news ticker (moved from index.html) ----------
     async function fetchWithTimeout(url, timeout) {
         const controller = new AbortController();
         const id = setTimeout(() => controller.abort(), timeout || 6000);
@@ -541,10 +537,9 @@
             }).join('');
             tickerScroll.innerHTML = newsContent + newsContent;
             section.style.display = '';
-        } catch (error) { /* keep hidden if feeds fail */ }
+        } catch (error) {  }
     }
 
-    // ---------- init ----------
     loadPosts();
     fetchCybersecurityNews();
     </script>
